@@ -10,7 +10,9 @@
 - ✅ NumPy & Pandas
 - ✅ Data Visualization
 - ✅ SQL
-- [ ] Data Cleaning & Preprocessing
+- ✅ Data Cleaning & Preprocessing
+    + https://www.kaggle.com/learn/data-cleaning
+    + https://www.kaggle.com/code/pkdarabi/data-preprocessing-for-machine-learning
 
 ### Phase 3 — Machine Learning
 - [ ] Machine Learning Fundamentals
