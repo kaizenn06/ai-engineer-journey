@@ -1,4 +1,3 @@
--- Bai bua meo the AC =))
 DELETE lh1
 FROM LoyaltyHistory lh1
 JOIN LoyaltyHistory lh2

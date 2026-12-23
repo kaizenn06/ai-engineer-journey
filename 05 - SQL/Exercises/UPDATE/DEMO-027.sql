@@ -1,4 +1,3 @@
--- Bai bua deo the AC =))
 UPDATE Payment
 SET 
     Status = 'PAID',

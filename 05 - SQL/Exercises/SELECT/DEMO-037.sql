@@ -1,4 +1,3 @@
--- Bai bua deo the AC =))
 SELECT
     s.OrderID,
     c.CustomerName,

@@ -1,4 +1,3 @@
--- Bai bua meo the Ac =))
 DELETE FROM CustomerArchive ca
 WHERE
     COALESCE(
